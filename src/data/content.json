@@ -1,0 +1,84 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "icon": "bi-activity",
+      "title": "Nesciunt Mete",
+      "content": "Provident nihil minus qui consequatur non omnis maiores. Eos accusantium minus dolores iure perferendis tempore et consequatur."
+    },
+    {
+      "id": 2,
+      "icon": "bi-broadcast",
+      "title": "Eosle Commodi",
+      "content": "Ut autem aut autem non a. Sint sint nt facilisi nam iusto sit. Libero corrupti neque eum hic non ut nesciunt dolorem."
+    },
+    {
+      "id": 3,
+      "icon": "bi-easel",
+      "title": "Ledo Markt",
+      "content": "Ut excepturi voluptatem nisi sed. Quidem fuga consequatur. Minus ea aut. Vel qui id voluptas adipisci eos earum corrupti."
+    },
+    {
+      "id": 4,
+      "icon": "bi-bounding-box-circles",
+      "title": "Asperiores Commodit",
+      "content": "Non et temporibus minus omnis sed dolor esse consequatur. Cupiditate sed error ea fuga sit provident adipisci neque."
+    },
+    {
+      "id": 5,
+      "icon": "bi-calendar-check",
+      "title": "Velit Doloremque",
+      "content": "Cumque et suscipit saepe. Eat maiores autem enim facilisi et aut ipsam corporis aut. Sed animi at autem alias eius labore."
+    },
+    {
+      "id": 6,
+      "icon": "bi-chat-square-text",
+      "title": "Dolori Architecto",
+      "content": "Hic molestias ea quibusdam eos. Fugiat enim doloremque aut neque non et debitis iure. Corrupti recusandae ducimus enim."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Matt Brandon",
+      "job": "Freelancer",
+      "content": "Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.",
+      "avatar": "image/mat.jpg"
+    },
+    {
+      "id": 2,
+      "name": "John Larson",
+      "job": "Entrepreneur",
+      "content": "Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.",
+      "avatar": "image/john.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Saul Goodman",
+      "job": "Ceo & Founder",
+      "content": "Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.",
+      "avatar": "image/saul.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Sara Knight",
+      "job": "Designer",
+      "content": "Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.",
+      "avatar": "image/sarah.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Brandon Clark",
+      "job": "Developer",
+      "content": "Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.",
+      "avatar": "image/walter.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Emma Wilson",
+      "job": "Store Owner",
+      "content": "Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat esse veniam culpa fore.",
+      "avatar": "image/william.jpg"
+    }
+  ]
+}

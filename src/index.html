@@ -8,11 +8,35 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        .text-success {
+            color: #10BC69 !important;
+        }
+        .btn-success {
+            background-color: #10BC69 !important;
+            border-color: #10BC69 !important;
+        }
+        .btn-success:hover {
+            background-color: #0e9f59 !important;
+            border-color: #0d9350 !important;
+        }
+        .btn-outline-success {
+            color: #10BC69 !important;
+            border-color: #10BC69 !important;
+        }
+        .btn-outline-success:hover {
+            background-color: #10BC69 !important;
+            border-color: #10BC69 !important;
+        }
+        .bg-success {
+            background-color: #10BC69 !important;
+        }
+    </style>
 </head>
 
 <body class="bg-light">
 
-    <!-- Navbar -->
+    
     <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
         <div class="container">
             <a class="navbar-brand fw-bold fs-4 text-dark" href="#">Elegat</a>
@@ -32,12 +56,6 @@
                     <li class="nav-item">
                         <a class="nav-link text-secondary" href="#">Services</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-secondary" href="#">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link text-secondary" href="#">Team</a>
-                    </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle text-secondary" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">
@@ -55,7 +73,12 @@
                     <li class="nav-item">
                         <a class="nav-link text-secondary" href="#">Contact</a>
                     </li>
-                    <li class="nav-item ms-lg-3">
+                    <li class="nav-item ms-lg-2">
+                        <a href="admin.html" class="btn btn-outline-success rounded-pill px-3" title="Manage Content">
+                            <i class="bi bi-gear-fill"></i> Admin
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
                         <button type="button" class="btn btn-success rounded-pill px-4">Get Started</button>
                     </li>
                 </ul>
@@ -64,7 +87,7 @@
     </nav>
 
     <main>
-        <!-- Hero Section -->
+        
         <section class="py-5 bg-light">
             <div class="container py-5">
                 <div class="row align-items-center">
@@ -80,13 +103,13 @@
                         </div>
                     </div>
                     <div class="col-lg-6">
-                        <img class="img-fluid rounded shadow" src="./96697e0c5974771ceaaa36a458cf1e655ad7009c.png" alt="Team collaboration">
+                        <img class="img-fluid rounded shadow" src="image/96697e0c5974771ceaaa36a458cf1e655ad7009c.png" alt="Team collaboration">
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Features Section -->
+        
         <section class="py-5 bg-white">
             <div class="container py-4">
                 <div class="row g-4">
@@ -115,20 +138,19 @@
             </div>
         </section>
 
-        <!-- About Section -->
         <section class="py-5 bg-light">
             <div class="container py-5">
-                <!-- Section Header -->
+               
                 <div class="text-center mb-5 position-relative" style="padding-top: 3rem;">
                     <h2 class="display-1 fw-bold text-uppercase position-absolute start-50 translate-middle-x opacity-10" style="top: 0; z-index: 0; color: #e0e0e0;">ABOUT US</h2>
                     <h2 class="display-6 fw-bold text-uppercase text-secondary mb-3 position-relative" style="z-index: 1;">ABOUT</h2>
                     <p class="text-secondary position-relative" style="z-index: 1;">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
                 </div>
 
-                <!-- About Content -->
+                
                 <div class="row align-items-center mb-5">
                     <div class="col-lg-5 mb-4 mb-lg-0">
-                        <img class="img-fluid rounded shadow-lg" src="./96697e0c5974771ceaaa36a458cf1e655ad7009c.png" alt="About us">
+                        <img class="img-fluid rounded shadow-lg" src="image/96697e0c5974771ceaaa36a458cf1e655ad7009c.png" alt="About us">
                     </div>
                     <div class="col-lg-7">
                         <h3 class="fw-bold text-secondary mb-3">Voluptatem dignissimos provident quasi corporis voluptates sit assumenda.</h3>
@@ -155,7 +177,7 @@
                     </div>
                 </div>
 
-                <!-- Statistics -->
+                
                 <div class="row text-center g-4">
                     <div class="col-6 col-md-3">
                         <div class="p-3">
@@ -185,7 +207,7 @@
             </div>
         </section>
 
-        <!-- Services Section -->
+        
         <section class="py-5 bg-white">
             <div class="container py-5">
                 
@@ -195,273 +217,26 @@
                     <p class="text-secondary position-relative" style="z-index: 1;">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
                 </div>
 
-                
-                <div class="row g-4">
-                    
-                    <div class="col-lg-4 col-md-6">
-                        <div class="bg-white border rounded p-4 h-100 text-center shadow-sm">
-                            <div class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded p-3 mb-3" style="width: 60px; height: 60px;">
-                                <i class="bi bi-activity fs-4"></i>
-                            </div>
-                            <h5 class="fw-bold text-secondary mb-3">Nesciunt Mete</h5>
-                            <p class="text-secondary mb-0">Provident nihil minus qui consequatur non omnis maiores. Eos accusantium minus dolores iure perferendis tempore et consequatur.</p>
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6">
-                        <div class="bg-white border rounded p-4 h-100 text-center shadow-sm">
-                            <div class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded p-3 mb-3" style="width: 60px; height: 60px;">
-                                <i class="bi bi-broadcast fs-4"></i>
-                            </div>
-                            <h5 class="fw-bold text-secondary mb-3">Eosle Commodi</h5>
-                            <p class="text-secondary mb-0">Ut autem aut autem non a. Sint sint nt facilisi nam iusto sit. Libero corrupti neque eum hic non ut nesciunt dolorem.</p>
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6">
-                        <div class="bg-white border rounded p-4 h-100 text-center shadow-sm">
-                            <div class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded p-3 mb-3" style="width: 60px; height: 60px;">
-                                <i class="bi bi-easel fs-4"></i>
-                            </div>
-                            <h5 class="fw-bold text-secondary mb-3">Ledo Markt</h5>
-                            <p class="text-secondary mb-0">Ut excepturi voluptatem nisi sed. Quidem fuga consequatur. Minus ea aut. Vel qui id voluptas adipisci eos earum corrupti.</p>
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6">
-                        <div class="bg-white border rounded p-4 h-100 text-center shadow-sm">
-                            <div class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded p-3 mb-3" style="width: 60px; height: 60px;">
-                                <i class="bi bi-bounding-box-circles fs-4"></i>
-                            </div>
-                            <h5 class="fw-bold text-secondary mb-3">Asperiores Commodit</h5>
-                            <p class="text-secondary mb-0">Non et temporibus minus omnis sed dolor esse consequatur. Cupiditate sed error ea fuga sit provident adipisci neque.</p>
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6">
-                        <div class="bg-white border rounded p-4 h-100 text-center shadow-sm">
-                            <div class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded p-3 mb-3" style="width: 60px; height: 60px;">
-                                <i class="bi bi-calendar-check fs-4"></i>
-                            </div>
-                            <h5 class="fw-bold text-secondary mb-3">Velit Doloremque</h5>
-                            <p class="text-secondary mb-0">Cumque et suscipit saepe. Eat maiores autem enim facilisi et aut ipsam corporis aut. Sed animi at autem alias eius labore.</p>
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6">
-                        <div class="bg-white border rounded p-4 h-100 text-center shadow-sm">
-                            <div class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded p-3 mb-3" style="width: 60px; height: 60px;">
-                                <i class="bi bi-chat-square-text fs-4"></i>
-                            </div>
-                            <h5 class="fw-bold text-secondary mb-3">Dolori Architecto</h5>
-                            <p class="text-secondary mb-0">Hic molestias ea quibusdam eos. Fugiat enim doloremque aut neque non et debitis iure. Corrupti recusandae ducimus enim.</p>
-                        </div>
-                    </div>
+                <!-- Services Container - Data loaded from JSON -->
+                <div id="servicesContainer" class="row g-4">
+                    <!-- Content will be dynamically loaded -->
                 </div>
             </div>
         </section>
 
-        
-        <section class="py-5 bg-light">
-            <div class="container py-5">
-               
-                <div class="text-center mb-5 position-relative" style="padding-top: 3rem;">
-                    <h2 class="display-1 fw-bold text-uppercase position-absolute start-50 translate-middle-x opacity-10" style="top: 0; z-index: 0; color: #e0e0e0;">PORTFOLIO</h2>
-                    <h2 class="display-6 fw-bold text-uppercase text-secondary mb-3 position-relative" style="z-index: 1;">PORTFOLIO</h2>
-                    <p class="text-secondary position-relative" style="z-index: 1;">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-                </div>
 
-                
-                <ul class="nav nav-pills justify-content-center mb-5 gap-2" id="portfolioFilter">
-                    <li class="nav-item">
-                        <button class="nav-link text-success fw-semibold" data-filter="all">ALL</button>
-                    </li>
-                    <li class="nav-item">
-                        <button class="nav-link text-secondary fw-semibold" data-filter="app">APP</button>
-                    </li>
-                    <li class="nav-item">
-                        <button class="nav-link text-secondary fw-semibold" data-filter="product">PRODUCT</button>
-                    </li>
-                    <li class="nav-item">
-                        <button class="nav-link text-secondary fw-semibold" data-filter="branding">BRANDING</button>
-                    </li>
-                    <li class="nav-item">
-                        <button class="nav-link text-secondary fw-semibold" data-filter="books">BOOKS</button>
-                    </li>
-                </ul>
-
-                
-                <div class="row g-4" id="portfolioGrid">
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="app">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="phone.jpg" class="img-fluid w-100" alt="App 1">
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="product">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="smartw.jpg" class="img-fluid w-100" alt="Product 1">
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="branding">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="mypham.jpg" class="img-fluid w-100" alt="Branding 1">
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="books">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="book.jpg" class="img-fluid w-100" alt="Book 1">
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="app">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="phon2.jpg" class="img-fluid w-100" alt="App 2">
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="product">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="camera.jpg" class="img-fluid w-100" alt="Product 2">
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="branding">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="mypham2.jpg" class="img-fluid w-100" alt="Branding 2">
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="books">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="kinh.jpg" class="img-fluid w-100" alt="Book 2">
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="app">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="classic.jpg" class="img-fluid w-100" alt="App 3">
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="product">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="light.jpg" class="img-fluid w-100" alt="Product 3">
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="branding">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="hummies.jpg" class="img-fluid w-100" alt="Branding 3">
-                        </div>
-                    </div>
-
-                    
-                    <div class="col-lg-4 col-md-6 portfolio-item" data-category="books">
-                        <div class="position-relative overflow-hidden rounded">
-                            <img src="lagom.jpg" class="img-fluid w-100" alt="Book 3">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Testimonials Section -->
         <section class="py-5 bg-white">
             <div class="container py-5">
-                <!-- Section Header -->
+                
                 <div class="text-center mb-5 position-relative" style="padding-top: 3rem;">
                     <h2 class="display-1 fw-bold text-uppercase position-absolute start-50 translate-middle-x opacity-10" style="top: 0; z-index: 0; color: #e0e0e0;">TESTIMONIALS</h2>
                     <h2 class="display-6 fw-bold text-uppercase text-secondary mb-3 position-relative" style="z-index: 1;">TESTIMONIALS</h2>
                     <p class="text-secondary position-relative" style="z-index: 1;">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
                 </div>
 
-                <!-- Testimonials Carousel -->
-                <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
-                    <div class="carousel-inner">
-                        <!-- Testimonial 1 -->
-                        <div class="carousel-item active">
-                            <div class="row justify-content-center">
-                                <div class="col-lg-10">
-                                    <div class="row g-4">
-                                        <!-- Testimonial Card 1 -->
-                                        <div class="col-md-4">
-                                            <div class="bg-light p-4 rounded h-100">
-                                                <div class="mb-3">
-                                                    <i class="bi bi-quote fs-3 text-secondary"></i>
-                                                </div>
-                                                <p class="text-secondary fst-italic mb-4">Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</p>
-                                                <div class="d-flex align-items-center">
-                                                    <img src="mat.jpg" class="rounded-circle me-3" alt="Matt Brandon" style="width: 60px; height: 60px;">
-                                                    <div>
-                                                        <h6 class="mb-0 fw-bold">Matt Brandon</h6>
-                                                        <small class="text-secondary">Freelancer</small>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                                        <!-- Testimonial Card 2 -->
-                                        <div class="col-md-4">
-                                            <div class="bg-light p-4 rounded h-100">
-                                                <div class="mb-3">
-                                                    <i class="bi bi-quote fs-3 text-secondary"></i>
-                                                </div>
-                                                <p class="text-secondary fst-italic mb-4">Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.</p>
-                                                <div class="d-flex align-items-center">
-                                                    <img src="john.jpg" class="rounded-circle me-3" alt="John Larson" style="width: 60px; height: 60px;">
-                                                    <div>
-                                                        <h6 class="mb-0 fw-bold">John Larson</h6>
-                                                        <small class="text-secondary">Entrepreneur</small>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                                        <!-- Testimonial Card 3 -->
-                                        <div class="col-md-4">
-                                            <div class="bg-light p-4 rounded h-100">
-                                                <div class="mb-3">
-                                                    <i class="bi bi-quote fs-3 text-secondary"></i>
-                                                </div>
-                                                <p class="text-secondary fst-italic mb-4">Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.</p>
-                                                <div class="d-flex align-items-center">
-                                                    <img src="saul.jpg" class="rounded-circle me-3" alt="Saul Goodman" style="width: 60px; height: 60px;">
-                                                    <div>
-                                                        <h6 class="mb-0 fw-bold">Saul Goodman</h6>
-                                                        <small class="text-secondary">Ceo & Founder</small>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        
-                    <div class="carousel-indicators position-relative mt-4" style="bottom: auto;">
-                        <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="0" class="active bg-success" aria-current="true" aria-label="Slide 1"></button>
-                        <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="1" class="bg-success" aria-label="Slide 2"></button>
-                    </div>
+              <!-- Testimonials Container - Data loaded from JSON -->
+                <div id="testimonialsContainer">
+                    <!-- Content will be dynamically loaded -->
                 </div>
             </div>
         </section>
@@ -472,72 +247,6 @@
                 <h2 class="display-6 fw-bold mb-3">Call To Action</h2>
                 <p class="lead mb-4">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
                 <button type="button" class="btn btn-outline-light btn-lg rounded-pill px-5">Call To Action</button>
-            </div>
-        </section>
-
-        <!-- Team Section -->
-        <section class="py-5 bg-light">
-            <div class="container py-5">
-                <!-- Section Header -->
-                <div class="text-center mb-5 position-relative" style="padding-top: 3rem;">
-                    <h2 class="display-1 fw-bold text-uppercase position-absolute start-50 translate-middle-x opacity-10" style="top: 0; z-index: 0; color: #e0e0e0;">SECTION TITLE</h2>
-                    <h2 class="display-6 fw-bold text-uppercase text-secondary mb-3 position-relative" style="z-index: 1;">TEAM</h2>
-                    <p class="text-secondary position-relative" style="z-index: 1;">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-                </div>
-
-                <!-- Team Grid -->
-                <div class="row g-4">
-                    <!-- Team Member 1 -->
-                    <div class="col-lg-4 col-md-6">
-                        <div class="bg-white rounded overflow-hidden shadow-sm">
-                            <img src="walter.jpg" class="img-fluid w-100" alt="Walter White">
-                            <div class="p-4 bg-white">
-                                <h5 class="fw-bold mb-1">Walter White</h5>
-                                <p class="text-secondary mb-3">Chief Executive Officer</p>
-                                <div class="d-flex gap-2">
-                                    <a href="#" class="text-dark"><i class="bi bi-twitter"></i></a>
-                                    <a href="#" class="text-dark"><i class="bi bi-facebook"></i></a>
-                                    <a href="#" class="text-dark"><i class="bi bi-instagram"></i></a>
-                                    <a href="#" class="text-dark"><i class="bi bi-linkedin"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Team Member 2 -->
-                    <div class="col-lg-4 col-md-6">
-                        <div class="bg-white rounded overflow-hidden shadow-sm">
-                            <img src="sarah.jpg" class="img-fluid w-100" alt="Sarah Jhonson">
-                            <div class="p-4 bg-white">
-                                <h5 class="fw-bold mb-1">Sarah Jhonson</h5>
-                                <p class="text-secondary mb-3">Product Manager</p>
-                                <div class="d-flex gap-2">
-                                    <a href="#" class="text-dark"><i class="bi bi-twitter"></i></a>
-                                    <a href="#" class="text-dark"><i class="bi bi-facebook"></i></a>
-                                    <a href="#" class="text-dark"><i class="bi bi-instagram"></i></a>
-                                    <a href="#" class="text-dark"><i class="bi bi-linkedin"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Team Member 3 -->
-                    <div class="col-lg-4 col-md-6">
-                        <div class="bg-white rounded overflow-hidden shadow-sm">
-                            <img src="william.jpg" class="img-fluid w-100" alt="William Anderson">
-                            <div class="p-4 bg-white">
-                                <h5 class="fw-bold mb-1">William Anderson</h5>
-                                <p class="text-secondary mb-3">CTO</p>
-                                <div class="d-flex gap-2">
-                                    <a href="#" class="text-dark"><i class="bi bi-twitter"></i></a>
-                                    <a href="#" class="text-dark"><i class="bi bi-facebook"></i></a>
-                                    <a href="#" class="text-dark"><i class="bi bi-instagram"></i></a>
-                                    <a href="#" class="text-dark"><i class="bi bi-linkedin"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -647,11 +356,11 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    
     <footer class="bg-white py-5 border-top">
         <div class="container">
             <div class="row g-4">
-                <!-- Company Info -->
+                
                 <div class="col-lg-3 col-md-6">
                     <h5 class="fw-bold mb-3">Elegat</h5>
                     <p class="text-secondary mb-2">A108 Adam Street</p>
@@ -660,7 +369,7 @@
                     <p class="text-secondary mb-0"><strong>Email:</strong> info@example.com</p>
                 </div>
 
-                <!-- Useful Links -->
+                
                 <div class="col-lg-3 col-md-6">
                     <h6 class="fw-bold mb-3">Useful Links</h6>
                     <ul class="list-unstyled">
@@ -672,7 +381,7 @@
                     </ul>
                 </div>
 
-                <!-- Our Services -->
+               
                 <div class="col-lg-3 col-md-6">
                     <h6 class="fw-bold mb-3">Our Services</h6>
                     <ul class="list-unstyled">
@@ -684,7 +393,7 @@
                     </ul>
                 </div>
 
-                <!-- Follow Us -->
+           
                 <div class="col-lg-3 col-md-6">
                     <h6 class="fw-bold mb-3">Follow Us</h6>
                     <p class="text-secondary mb-3">Cras fermentum odio eu feugiat lide par naso tierra videa magna derita valies</p>
@@ -707,7 +416,7 @@
         </div>
     </footer>
 
-    <!-- Copyright -->
+    
     <div class="bg-dark text-white py-3">
         <div class="container">
             <div class="row align-items-center">
@@ -724,7 +433,9 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
-
+    
+    <!-- Content Renderer - Tách biệt data và presentation -->
+    <script src="js/content-renderer.js"></script>
 
 </body>
 </html>
